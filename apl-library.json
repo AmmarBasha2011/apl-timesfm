@@ -1,0 +1,20 @@
+{
+  "name": "timesfm",
+  "package": "timesfm",
+  "version": "1.0.0",
+  "title": "مكتبة timesfm — مكتبة timesfm للغة APL للغة APL",
+  "description": "مكتبة timesfm للغة APL. كلمات عربية للغة APL تلف حزمة timesfm.",
+  "entry": "timesfm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "timesfm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "timesfm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-timesfm"
+}
