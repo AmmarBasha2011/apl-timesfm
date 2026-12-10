@@ -3,7 +3,7 @@
  "package": "timesfm",
  "version": "1.0.0",
  "title": "مكتبة timesfm للغة APL",
- "description": "مكتبة timesfm للغة APL. كلمات عربية للغة APL تلف حزمة timesfm.",
+ "description": "نموذج أساسي للسلاسل الزمنية بأسماء عربية: التنبّؤ والمعايرة.",
  "entry": "timesfm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
